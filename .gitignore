@@ -1,0 +1,33 @@
+# Terraform working directory
+**/.terraform/*
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Saved plans
+*.tfplan
+*.tfplan.*
+tfplan
+
+# Local variable secrets and overrides
+*.auto.tfvars
+*.auto.tfvars.json
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Credentials and private keys
+*.pem
+*.pfx
+*.key
+id_rsa
+id_ed25519
+
+# Crash logs and local environment files
+crash.log
+crash.*.log
+.env
+.env.*
