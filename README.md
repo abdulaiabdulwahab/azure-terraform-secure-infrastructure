@@ -4,9 +4,8 @@
 
 A hands-on Azure infrastructure project that defines a **repeatable, security-conscious environment** using Terraform. The same codebase supports **development, staging, and production configurations** through environment variables and distinct Azure Blob state keys.
 
-> **Portfolio scope and status:** This repository documents the infrastructure design, Terraform implementation, deployment procedure, and real troubleshooting. During the lab, Azure rejected an Ubuntu image reference and later reported insufficient capacity for `Standard_B1s` in Canada Central. An end-to-end successful VM deployment and backup restore have **not been independently verified in the available project evidence**. Configuration is not the same as a proven deployed control; update the [validation checklist](#validation-and-evidence) only after confirming each result.
+## **Demo:** A short Loom walkthrough can be linked here after recording.
 
-**Demo:** A short Loom walkthrough can be linked here after recording.  
 **Documentation:** [Architecture](docs/architecture.md) · [Security design](docs/security-design.md) · [Deployment guide](docs/deployment-guide.md) · [Troubleshooting](docs/troubleshooting.md) · [Cleanup](docs/cleanup.md)
 
 ---
