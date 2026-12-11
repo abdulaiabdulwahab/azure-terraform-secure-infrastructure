@@ -4,7 +4,7 @@
 
 A hands-on Azure infrastructure project that defines a **repeatable, security-conscious environment** using Terraform. The same codebase supports **development, staging, and production configurations** through environment variables and distinct Azure Blob state keys.
 
-## **Demo:** A Video walkthrough will be linked here after recording.
+## Watch Technical Walkthrough Video Here: (https://youtu.be/evgPJcJJ3LA) 
 
 **Documentation:** [Architecture](docs/architecture.md) · [Security design](docs/security-design.md) · [Deployment guide](docs/deployment-guide.md) · [Troubleshooting](docs/troubleshooting.md) · [Cleanup](docs/cleanup.md)
 
